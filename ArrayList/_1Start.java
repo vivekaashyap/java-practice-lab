@@ -15,9 +15,9 @@ public class _1Start {
         System.out.println(list);
         int t = list.get(2);
         System.out.println(t);
-        list.set(3, 40);
+        list.set(2, 40);
         System.out.println(list);
-        System.out.println(list.contains(5 - 1));
+        System.out.println(list.contains(2));
         System.out.println(list.contains(50));
         System.out.println(list.size());
     }

@@ -40,6 +40,5 @@ public class _5multi {
             }
             System.out.println();
         }
-
     }
 }
